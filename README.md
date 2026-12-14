@@ -2,7 +2,7 @@
 
 ![Tyler Keesee — building useful software, one real problem at a time](assets/header.svg)
 
-**Windows tools · Practical automation · Software that helps people**
+**Software Engineering · Electrical Testing · Windows Systems · Automation**
 
 [RescuePC ↗](https://www.rescuepcrepairs.com/) &nbsp; · &nbsp; [Get in touch ↗](mailto:rescuepcrepairs@gmail.com)
 
@@ -10,9 +10,9 @@
 
 ## Hey, I'm Tyler.
 
-I work in IT, study Computer Science, and founded [RescuePC](https://www.rescuepcrepairs.com/). I build practical software that makes everyday technology easier to troubleshoot, maintain, and use.
+I'm a Computer Science student, IT and electrical testing practitioner, and founder of [RescuePC](https://www.rescuepcrepairs.com/). I build software at the intersection of Windows systems, hardware diagnostics, electrical simulation, and practical automation.
 
-My work starts with a practical problem: a PC that needs troubleshooting, a repetitive task that takes too long, or a concept that could be easier to learn. I like turning those problems into software people can actually use.
+My work connects real-world engineering problems with software: from building and programming test fixtures to developing diagnostic tools and interactive simulators. I focus on reliability, reproducible testing, and usable interfaces.
 
 **Explore:** [Selected work](#selected-work) · [My toolkit](#my-toolkit) · [What drives me](#what-drives-me) · [On GitHub](#on-github) · [Connect](#lets-connect)
 
@@ -24,9 +24,9 @@ My work starts with a practical problem: a PC that needs troubleshooting, a repe
 
 ### 🛠️ RescuePC
 
-Proprietary Windows repair software for diagnostics, driver management, security scanning, and system maintenance. The product behind my business; source code is private.
+A commercial Windows repair and diagnostics platform that brings system maintenance, network troubleshooting, security checks, and repair automation into a unified workflow. Proprietary software developed for my business.
 
-**Windows · PowerShell · Automation**
+**PowerShell · TypeScript · Windows · Automation**
 
 [Explore RescuePC ↗](https://www.rescuepcrepairs.com/)
 
@@ -35,7 +35,7 @@ Proprietary Windows repair software for diagnostics, driver management, security
 
 ### ⚡ TestLab3D
 
-An interactive 3D electrical test engineering laboratory for building wire harnesses, simulating electrical measurements, diagnosing faults, and programming virtual test sequences. Development source is private.
+An interactive 3D electrical test engineering simulator for designing wire harnesses, probing virtual instruments, diagnosing wiring faults, and programming automated test sequences. Includes a circuit solver, interactive schematics, and project persistence. Private source; public development preview.
 
 **TypeScript · React · Three.js · Rust/Tauri**
 
@@ -48,7 +48,7 @@ An interactive 3D electrical test engineering laboratory for building wire harne
 
 ### 🎮 Bully: Scholarship Edition PC Fix
 
-A Windows compatibility and controls project featuring native C++ patches, Direct3D 9 diagnostics, frame-timing measurements, and a C# installer with integrity checks and rollback. Preview release; gameplay validation is ongoing.
+A native Windows compatibility project exploring legacy game input, rendering, and frame pacing through C++ runtime patches and Direct3D 9 diagnostics. Includes a C# setup utility with integrity verification and rollback. Experimental preview.
 
 **C++ · C# · Win32 · Direct3D 9**
 
@@ -59,7 +59,7 @@ A Windows compatibility and controls project featuring native C++ patches, Direc
 
 ### 📡 Hardware Analyzer Pro
 
-A desktop hardware monitor for CPU, memory, GPU, storage, and network metrics, with live graphs and export tools.
+A desktop diagnostics application that collects CPU, GPU, memory, storage, and network telemetry through hardware-specific interfaces. Presents real-time graphs, system reports, and exportable data.
 
 **Python · PyQt6 · System monitoring**
 
@@ -73,14 +73,14 @@ A desktop hardware monitor for CPU, memory, GPU, storage, and network metrics, w
 
 ## My toolkit
 
-These technologies appear in my projects or development workflow. This is not a claim of mastery, and projects marked as experiments are not production certifications.
+Languages and technologies used across my projects and development workflow.
 
 | Area | Languages & tools |
 | :--- | :--- |
-| Languages represented in projects | Python, JavaScript, TypeScript, Go, PowerShell |
-| Interfaces & UI | PyQt6, browser-based interfaces, HTML, CSS |
-| Development workflow | Git, GitHub, VS Code, Vercel |
-| Studying and improving | Computer Science fundamentals, software reliability, security practices |
+| Languages represented in projects | TypeScript, JavaScript, Rust, C++, C#, Go, Python, PowerShell |
+| Interfaces & UI | React, Three.js, Tauri, PyQt6, HTML/CSS |
+| Development workflow | Git, GitHub Actions, VS Code, Vercel |
+| Engineering focus | Electrical testing, Windows systems, diagnostics, simulation, software reliability |
 
 ### Automatically detected repository languages
 
@@ -92,10 +92,10 @@ JavaScript (7) · Python (6) · CSS (5) · Go (2) · TypeScript (2) · C# (1) ·
 
 ## What drives me
 
-- **Useful tools.** Build around real troubleshooting and workflow problems.
-- **Thoughtful engineering.** Keep improving reliability, performance, and security.
-- **Learning by doing.** Connect Computer Science coursework with hands-on projects.
-- **Building a business.** Keep developing RescuePC alongside work and school.
+- **Systems and diagnostics:** understand how software interacts with hardware and operating systems.
+- **Electrical test engineering:** translate practical fixture, measurement, and troubleshooting workflows into software.
+- **Reliable automation:** prioritize repeatable tests, transparent limitations, and recoverable changes.
+- **Product development:** build useful software that solves real problems.
 
 ## On GitHub
 
@@ -110,7 +110,7 @@ Updated 2026-12-13 (UTC).
 
 ## Let's connect
 
-Interested in Windows tools, automation, or a project we could build together? I'd love to hear from you.
+Open to conversations about software engineering, electrical test engineering, Windows systems, and practical automation.
 
 **[Email](mailto:rescuepcrepairs@gmail.com)** · **[LinkedIn](https://www.linkedin.com/in/tyler-keesee-677baa326/)** · **[RescuePC](https://www.rescuepcrepairs.com/)**
 
