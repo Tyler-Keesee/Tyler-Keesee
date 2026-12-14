@@ -85,7 +85,7 @@ Languages and technologies used across my projects and development workflow.
 ### Automatically detected repository languages
 
 <!-- LANGUAGES:START -->
-JavaScript (7) · Python (6) · CSS (5) · Go (2) · TypeScript (2) · C# (1) · HTML (1) · Svelte (1)
+JavaScript (7) · Python (6) · CSS (5) · Go (2) · HTML (2) · TypeScript (2) · C# (1) · Svelte (1)
 <!-- LANGUAGES:END -->
 
 <sub>GitHub's primary-language metadata for original public repositories, not a measure of proficiency or an exhaustive list of technologies.</sub>
@@ -102,8 +102,8 @@ JavaScript (7) · Python (6) · CSS (5) · Go (2) · TypeScript (2) · C# (1) ·
 [![Public GitHub repository snapshot](assets/github-snapshot.svg)](https://github.com/Tyler-Keesee?tab=repositories)
 
 <!-- STATS:START -->
-**36 public repositories · 32 repositories starred · 41 stars received**  
-Updated 2026-12-13 (UTC).
+**37 public repositories · 32 repositories starred · 41 stars received**  
+Updated 2026-12-14 (UTC).
 <!-- STATS:END -->
 
 <sub>Public GitHub API snapshot, scheduled to refresh approximately every five minutes (GitHub may delay runs). Repository totals exclude private repositories; stars received are summed across original public repositories, excluding forks. The date shows the last successful refresh. [How it updates](docs/profile-maintenance.md).</sub>
