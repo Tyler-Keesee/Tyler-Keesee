@@ -33,30 +33,6 @@ Proprietary Windows repair software for diagnostics, driver management, security
 </td>
 <td width="50%" valign="top">
 
-### 📡 Hardware Analyzer Pro
-
-A desktop hardware monitor for CPU, memory, GPU, storage, and network metrics, with live graphs and export tools.
-
-**Python · PyQt6 · System monitoring**
-
-[Explore the code ↗](https://github.com/Tyler-Keesee/Hardware-Analyzer-Pro)
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 🧠 PyLearn IDE
-
-A browser-based Python learning environment with an editor, interactive console, and visual tools for exploring programming concepts.
-
-**JavaScript · Python · Learning tools**
-
-[Explore the code ↗](https://github.com/Tyler-Keesee/PyLearn-IDE)
-
-</td>
-<td width="50%" valign="top">
-
 ### ⚡ TestLab3D
 
 An interactive 3D electrical test engineering laboratory for building wire harnesses, simulating electrical measurements, diagnosing faults, and programming virtual test sequences. Development source is private.
@@ -64,6 +40,30 @@ An interactive 3D electrical test engineering laboratory for building wire harne
 **TypeScript · React · Three.js · Rust/Tauri**
 
 [Launch the web preview ↗](https://tyler-keesee.github.io/TestLab3D-Web/) · [Public repository ↗](https://github.com/Tyler-Keesee/TestLab3D-Web)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🎮 Bully: Scholarship Edition PC Fix
+
+A Windows compatibility and controls project featuring native C++ patches, Direct3D 9 diagnostics, frame-timing measurements, and a C# installer with integrity checks and rollback. Preview release; gameplay validation is ongoing.
+
+**C++ · C# · Win32 · Direct3D 9**
+
+[Explore the code ↗](https://github.com/Tyler-Keesee/Bully-Scholarship-Edition-PC-Fix)
+
+</td>
+<td width="50%" valign="top">
+
+### 📡 Hardware Analyzer Pro
+
+A desktop hardware monitor for CPU, memory, GPU, storage, and network metrics, with live graphs and export tools.
+
+**Python · PyQt6 · System monitoring**
+
+[Explore the code ↗](https://github.com/Tyler-Keesee/Hardware-Analyzer-Pro)
 
 </td>
 </tr>
