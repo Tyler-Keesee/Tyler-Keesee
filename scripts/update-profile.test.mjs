@@ -80,7 +80,7 @@ test('featured work uses current project links and avoids obsolete portfolio car
   const { readFile } = await import('node:fs/promises');
   const { fileURLToPath } = await import('node:url');
   const readme = await readFile(fileURLToPath(new URL('../README.md', import.meta.url)), 'utf8');
-  const projects = ['RescuePC', 'TestLab3D', 'Bully: Scholarship Edition PC Fix', 'Hardware Analyzer Pro'];
+  const projects = ['RescuePC', 'TestLab3D', 'DeskWidgets', 'Hardware Analyzer Pro'];
   const selected = readme.split('## Selected work')[1].split('## My toolkit')[0];
   let previous = -1;
   for (const project of projects) {
@@ -90,7 +90,8 @@ test('featured work uses current project links and avoids obsolete portfolio car
   }
   assert.match(selected, /tyler-keesee\.github\.io\/TestLab3D-Web\//);
   assert.match(selected, /github\.com\/Tyler-Keesee\/TestLab3D-Web/);
-  assert.doesNotMatch(selected, /Electrical Engineering Learning Lab|PyLearn IDE/);
+  assert.match(selected, /github\.com\/Tyler-Keesee\/Productivity-Booster/);
+  assert.doesNotMatch(selected, /Electrical Engineering Learning Lab|PyLearn IDE|Bully: Scholarship Edition PC Fix/);
   assert.match(readme, /assets\/header\.svg/);
   assert.match(readme, /assets\/github-snapshot\.svg/);
   assert.doesNotMatch(readme, /github.com\/RescuePC\/|rescuepc-repairs.github.io\/Portfolio/);
