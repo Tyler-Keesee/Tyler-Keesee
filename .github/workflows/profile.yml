@@ -7,10 +7,14 @@ on:
   push:
     branches: [main]
     paths:
+      - 'README.md'
+      - 'assets/header.svg'
       - 'scripts/**'
       - '.github/workflows/profile.yml'
   pull_request:
     paths:
+      - 'README.md'
+      - 'assets/header.svg'
       - 'scripts/**'
       - '.github/workflows/profile.yml'
 
