@@ -50,7 +50,7 @@ A 3D virtual electrical test laboratory for wire harness assembly, simulated mea
 
 ### 🖥️ DeskWidgets
 
-A desktop productivity dashboard with a clock, task manager, editable notes, and focus timer. Uses local storage for persistence and includes automated Windows tests for core interactions and saved data. Legacy Electron runtime; development project.
+A desktop productivity dashboard with a clock, task manager, editable notes, and focus timer. Uses local storage for persistence and includes automated Windows tests for core interactions and saved data. Pinned Electron runtime; development project.
 
 **JavaScript · Electron · HTML/CSS**
 
