@@ -46,13 +46,13 @@ An interactive 3D electrical test engineering simulator for designing wire harne
 <tr>
 <td width="50%" valign="top">
 
-### 🎮 Bully: Scholarship Edition PC Fix
+### 🖥️ DeskWidgets
 
-A native Windows compatibility project exploring legacy game input, rendering, and frame pacing through C++ runtime patches and Direct3D 9 diagnostics. Includes a C# setup utility with integrity verification and rollback. Experimental preview.
+A Windows desktop productivity dashboard combining a live clock, task management, persistent notes, and a focus-session timer in a single lightweight interface. Built with Electron and local browser storage; currently a legacy prototype.
 
-**C++ · C# · Win32 · Direct3D 9**
+**JavaScript · Electron · HTML/CSS**
 
-[Explore the code ↗](https://github.com/Tyler-Keesee/Bully-Scholarship-Edition-PC-Fix)
+[Explore the code ↗](https://github.com/Tyler-Keesee/Productivity-Booster)
 
 </td>
 <td width="50%" valign="top">
@@ -78,7 +78,7 @@ Languages and technologies used across my projects and development workflow.
 | Area | Languages & tools |
 | :--- | :--- |
 | Languages represented in projects | TypeScript, JavaScript, Rust, C++, C#, Go, Python, PowerShell |
-| Interfaces & UI | React, Three.js, Tauri, PyQt6, HTML/CSS |
+| Interfaces & UI | React, Three.js, Tauri, Electron, PyQt6, HTML/CSS |
 | Development workflow | Git, GitHub Actions, VS Code, Vercel |
 | Engineering focus | Electrical testing, Windows systems, diagnostics, simulation, software reliability |
 
