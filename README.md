@@ -57,13 +57,13 @@ A browser-based Python learning environment with an editor, interactive console,
 </td>
 <td width="50%" valign="top">
 
-### ⚡ Electrical Engineering Learning Lab
+### ⚡ TestLab3D
 
-A browser-based collection of circuit-analysis resources, tutorials, virtual-lab links, and a tested resource search.
+An interactive 3D electrical test engineering laboratory for building wire harnesses, simulating electrical measurements, diagnosing faults, and programming virtual test sequences. Development source is private.
 
-**JavaScript · HTML/CSS · CI tests**
+**TypeScript · React · Three.js · Rust/Tauri**
 
-[Explore the code ↗](https://github.com/Tyler-Keesee/Electrical-Engineering)
+[Launch the web preview ↗](https://tyler-keesee.github.io/TestLab3D-Web/) · [Public repository ↗](https://github.com/Tyler-Keesee/TestLab3D-Web)
 
 </td>
 </tr>
