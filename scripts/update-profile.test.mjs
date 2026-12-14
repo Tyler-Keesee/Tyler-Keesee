@@ -99,3 +99,29 @@ test('featured work uses current project links and avoids obsolete portfolio car
   assert.match(readme, /<!-- STATS:START -->/);
   assert.match(readme, /<!-- LANGUAGES:START -->/);
 });
+
+test('profile keeps its graphics, project destinations and evidence boundaries', async () => {
+  const { readFile } = await import('node:fs/promises');
+  const root = new URL('../', import.meta.url);
+  const readme = await readFile(new URL('README.md', root), 'utf8');
+  for (const file of ['assets/header.svg', 'assets/github-snapshot.svg']) {
+    const svg = await readFile(new URL(file, root), 'utf8');
+    assert.match(svg, /<svg\b/);
+    assert.ok(readme.includes(file));
+  }
+  const selected = readme.split('## Selected work')[1].split('## My toolkit')[0];
+  assert.equal((selected.match(/<td\b/g) || []).length, 4);
+  assert.equal((selected.match(/<\/td>/g) || []).length, 4);
+  for (const url of [
+    'https://www.rescuepcrepairs.com/',
+    'https://tyler-keesee.github.io/TestLab3D-Web/',
+    'https://github.com/Tyler-Keesee/TestLab3D-Web',
+    'https://github.com/Tyler-Keesee/Productivity-Booster',
+    'https://github.com/Tyler-Keesee/Hardware-Analyzer-Pro'
+  ]) assert.ok(selected.includes(url), 'Missing project link: ' + url);
+  assert.match(selected, /Compiled preview files/);
+  assert.match(selected, /Development source is private/);
+  assert.match(selected, /not a substitute for certified physical testing/);
+  for (const marker of ['STATS:START','STATS:END','LANGUAGES:START','LANGUAGES:END'])
+    assert.equal(readme.split('<!-- ' + marker + ' -->').length, 2);
+});
