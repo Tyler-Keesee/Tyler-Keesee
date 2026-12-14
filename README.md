@@ -8,11 +8,11 @@
 
 </div>
 
-## Hey, I'm Tyler.
+## About me
 
-I'm a Computer Science student, IT and electrical testing practitioner, and founder of [RescuePC](https://www.rescuepcrepairs.com/). I build software at the intersection of Windows systems, hardware diagnostics, electrical simulation, and practical automation.
+I'm Tyler Keesee, founder of [RescuePC](https://www.rescuepcrepairs.com/). My background combines computer science studies, IT, and hands-on electrical testing. I develop Windows utilities, diagnostic applications, engineering simulators, and automation tools.
 
-My work connects real-world engineering problems with software: from building and programming test fixtures to developing diagnostic tools and interactive simulators. I focus on reliability, reproducible testing, and usable interfaces.
+I build and program electrical test fixtures in my day-to-day work and apply that experience to software development. My focus is practical engineering: repeatable tests, reliable implementations, and interfaces that solve real problems.
 
 **Explore:** [Selected work](#selected-work) · [My toolkit](#my-toolkit) · [What drives me](#what-drives-me) · [On GitHub](#on-github) · [Connect](#lets-connect)
 
@@ -24,7 +24,7 @@ My work connects real-world engineering problems with software: from building an
 
 ### 🛠️ RescuePC
 
-A commercial Windows repair and diagnostics platform that brings system maintenance, network troubleshooting, security checks, and repair automation into a unified workflow. Proprietary software developed for my business.
+A proprietary Windows repair and diagnostics platform combining system maintenance, network troubleshooting, security checks, and repair automation. Developed as the product behind my business.
 
 **PowerShell · TypeScript · Windows · Automation**
 
@@ -35,11 +35,13 @@ A commercial Windows repair and diagnostics platform that brings system maintena
 
 ### ⚡ TestLab3D
 
-An interactive 3D electrical test engineering simulator for designing wire harnesses, probing virtual instruments, diagnosing wiring faults, and programming automated test sequences. Includes a circuit solver, interactive schematics, and project persistence. Private source; public development preview.
+A 3D virtual electrical test laboratory for wire harness assembly, simulated measurements, fault diagnosis, and programmable test sequences. Implements a circuit solver, interactive schematics, and project persistence. Educational simulation; not a substitute for certified physical testing.
 
 **TypeScript · React · Three.js · Rust/Tauri**
 
-[Launch the web preview ↗](https://tyler-keesee.github.io/TestLab3D-Web/) · [Public repository ↗](https://github.com/Tyler-Keesee/TestLab3D-Web)
+[Launch web preview ↗](https://tyler-keesee.github.io/TestLab3D-Web/) · [Compiled preview files ↗](https://github.com/Tyler-Keesee/TestLab3D-Web)
+
+<sub>Development source is private.</sub>
 
 </td>
 </tr>
@@ -48,22 +50,22 @@ An interactive 3D electrical test engineering simulator for designing wire harne
 
 ### 🖥️ DeskWidgets
 
-A Windows desktop productivity dashboard combining a live clock, task management, persistent notes, and a focus-session timer in a single lightweight interface. Built with Electron and local browser storage; currently a legacy prototype.
+A desktop productivity dashboard with a clock, task manager, editable notes, and focus timer. Uses local storage for persistence and includes automated Windows tests for core interactions and saved data. Legacy Electron runtime; development project.
 
 **JavaScript · Electron · HTML/CSS**
 
-[Explore the code ↗](https://github.com/Tyler-Keesee/Productivity-Booster)
+[Source and setup ↗](https://github.com/Tyler-Keesee/Productivity-Booster) · [CI ↗](https://github.com/Tyler-Keesee/Productivity-Booster/actions)
 
 </td>
 <td width="50%" valign="top">
 
 ### 📡 Hardware Analyzer Pro
 
-A desktop diagnostics application that collects CPU, GPU, memory, storage, and network telemetry through hardware-specific interfaces. Presents real-time graphs, system reports, and exportable data.
+A desktop hardware-monitoring application for CPU, GPU, memory, storage, and network metrics, with live graphs and data exports. Hardware and sensor availability vary by platform and driver.
 
 **Python · PyQt6 · System monitoring**
 
-[Explore the code ↗](https://github.com/Tyler-Keesee/Hardware-Analyzer-Pro)
+[Source and setup ↗](https://github.com/Tyler-Keesee/Hardware-Analyzer-Pro) · [CI ↗](https://github.com/Tyler-Keesee/Hardware-Analyzer-Pro/actions)
 
 </td>
 </tr>
@@ -92,10 +94,11 @@ JavaScript (7) · Python (6) · CSS (5) · Go (2) · HTML (2) · TypeScript (2) 
 
 ## What drives me
 
-- **Systems and diagnostics:** understand how software interacts with hardware and operating systems.
-- **Electrical test engineering:** translate practical fixture, measurement, and troubleshooting workflows into software.
-- **Reliable automation:** prioritize repeatable tests, transparent limitations, and recoverable changes.
-- **Product development:** build useful software that solves real problems.
+- **Systems engineering:** Windows diagnostics, hardware telemetry, and repair workflows.
+- **Electrical testing:** fixture programming, wire harness measurements, and virtual fault diagnosis.
+- **Software quality:** reproducible setup, automated regression tests, and transparent limitations.
+
+My repositories include completed tools, development previews, and earlier experiments. Consult each project's README and Actions history for setup requirements, test coverage, and known limitations.
 
 ## On GitHub
 
