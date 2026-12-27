@@ -87,7 +87,7 @@ Languages and technologies used across my projects and development workflow.
 ### Automatically detected repository languages
 
 <!-- LANGUAGES:START -->
-JavaScript (10) · Python (6) · CSS (4) · Go (2) · TypeScript (2) · C# (1) · HTML (1) · Svelte (1)
+JavaScript (9) · Python (6) · CSS (5) · Go (2) · TypeScript (2) · C# (1) · HTML (1) · Svelte (1)
 <!-- LANGUAGES:END -->
 
 <sub>GitHub's primary-language metadata for original public repositories, not a measure of proficiency or an exhaustive list of technologies.</sub>
